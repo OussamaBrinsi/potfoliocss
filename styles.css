@@ -1,0 +1,94 @@
+/* General setup */
+body {
+  font-family: "Roboto", sans-serif;
+  margin: 0;
+  color: #2f3640;
+  background-color: #f4f6fb;
+  line-height: 1.6;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #273c75;
+  padding: 15px 40px;
+  color: white;
+}
+
+.logo {
+  font-size: 1.5em;
+  font-weight: 700;
+}
+.logo span {
+  color: #00a8ff;
+}
+
+.nav-links ul {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+  margin: 0;
+}
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+.nav-links a:hover,
+.nav-links a.active {
+  color: #00a8ff;
+}
+
+/* Hero Section */
+.hero {
+  text-align: center;
+  padding: 100px 20px;
+  background: linear-gradient(to right, #192a56, #273c75);
+  color: white;
+}
+.hero span {
+  color: #00a8ff;
+}
+
+/* Content Sections */
+.content {
+  padding: 60px 20px;
+  max-width: 800px;
+  margin: 0 auto;
+  background: white;
+  margin-top: 40px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+.content h2 {
+  color: #273c75;
+  text-align: center;
+}
+.job {
+  border-left: 4px solid #00a8ff;
+  padding-left: 10px;
+  margin: 20px 0;
+}
+.date {
+  color: gray;
+  font-size: 0.9em;
+}
+.contact a {
+  color: #273c75;
+  text-decoration: none;
+}
+.contact a:hover {
+  text-decoration: underline;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #273c75;
+  color: white;
+  margin-top: 40px;
+}
